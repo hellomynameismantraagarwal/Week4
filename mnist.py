@@ -1,7 +1,7 @@
 import torch
 import torch.nn as nn
 from torchvision.datasets import MNIST
-from torchvision import transforms
+from torchvision import transforms #used to convert images to tensors
 from torch.utils.data import dataloader
 import matplotlib.pyplot as plt
 

@@ -23,7 +23,6 @@ def traii():
         loss.backward()
         optimizer.step()
         print(f"Epoch{epoch+1},w: {model.Linear.weight}, b: {model.Linear.bias} Loss: {loss.item()}")
-print("Helloooo")
 
     
 
@@ -117,3 +116,4 @@ def threexplusone():
 # threexplusone()
 # twotimes()
 # er()
+print("Helloooo")
