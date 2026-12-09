@@ -9,6 +9,10 @@ class MyModel(nn.Module):
     def forward(self, x):
         return self.Linear(x)
 
+#CNN's Convolutional Neural Network
+
+
+
 def traii():
     x = torch.tensor([[1.], [2.], [3.]])
     y = torch.tensor([[2.], [4.], [6.]])
